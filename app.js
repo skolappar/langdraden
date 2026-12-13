@@ -155,7 +155,7 @@
 
     var br = clamp(Math.min(W, H) * 0.10, 34, 66);
     L.start = { x: W / 2, y: H - clamp(H * 0.15, 60, 120), r: br };
-    L.igen = { x: W / 2, y: H - br * 0.72 - 26 * s, r: br * 0.72 };
+    L.igen = { x: W / 2, y: H - br * 0.72 - 26 * s - 24, r: br * 0.72 };
 
     uScale();
     raknaHits();
